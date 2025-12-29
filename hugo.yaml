@@ -1,0 +1,54 @@
+baseURL: "https://anyan.github.io/" 
+title: "My Blog"
+languageCode: "zh-cn"
+theme: ["PaperMod"]
+pagination:
+  pagerSize: 10
+enableRobotsTXT: true
+
+caches:
+  images:
+    dir: :cacheDir/images
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+
+params:
+  env: production
+  description: "My Blog"
+  author: "AY"
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowToc: true
+
+  homeInfoParams:
+    Title: "Hi, this is Anyan's Blog"
+    Content: "Testing..."
+
+  socialIcons:
+    - name: github
+      url: "https://github.com/<username>"
+    # - name: twitter
+    #   url: "https://x.com/<username>"
+
+menu:
+  main:
+    - name: Archive
+      url: /archives/
+      weight: 10
+    - name: Tags
+      url: /tags/
+      weight: 20
+    - name: Search
+      url: /search/
+      weight: 30
+
+taxonomies:
+  tag: tags
+  category: categories
